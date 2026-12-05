@@ -1,2 +1,5 @@
-# speech-loss-demo
-When Speech Evidence Disappears — overfitting diagnostics and paired speech demos for local abstention.
+# When Speech Evidence Disappears
+
+Audio samples from eight provisional training examples.
+
+https://alphawarheads.github.io/speech-loss-demo/
